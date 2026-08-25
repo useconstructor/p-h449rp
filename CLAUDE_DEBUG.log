@@ -1,0 +1,25 @@
+API Error: Request rejected (429) · Too many tokens per day, please wait before trying again.
+
+
+=== GIT STATUS ===
+ M app/globals.css
+ M app/layout.tsx
+ M app/page.tsx
+?? .build-instructions.md
+?? CLAUDE_DEBUG.log
+?? app/components/
+?? app/for/
+?? app/pricing/
+?? app/use-cases/
+
+=== FILES IN APP ===
+total 23
+drwxr-xr-x 1 builder builder   240 Aug 25 06:25 .
+drwxr-xr-x 1 builder builder   340 Aug 25 06:29 ..
+drwxr-xr-x 1 builder builder   120 Aug 25 06:25 components
+drwxr-xr-x 1 builder builder    80 Aug 25 06:25 for
+-rw-r--r-- 1 builder builder   196 Aug 25 06:25 globals.css
+-rw-r--r-- 1 builder builder   710 Aug 25 06:25 layout.tsx
+-rw-r--r-- 1 builder builder 21523 Aug 25 06:25 page.tsx
+drwxr-xr-x 1 builder builder    80 Aug 25 06:25 pricing
+drwxr-xr-x 1 builder builder    80 Aug 25 06:25 use-cases
